@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-page="home">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mado — Home</title>
+  <meta name="description" content="Mado — Middle Eastern meets modern. Order online." />
+  <link rel="icon" href="images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <!-- Slide-in Side Menu -->
+  <aside id="sideMenu" aria-hidden="true">
+    <div class="menu-header">
+      <span class="brand">Mado</span>
+      <button class="icon-btn" id="closeMenu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="menu-nav">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a href="menu.html" data-i18n="nav.menu"></a>
+      <a href="gallery.html" data-i18n="nav.gallery"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a href="contact.html" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="menu-footer">
+      <button class="toggle" id="darkToggle" data-i18n="ui.darkMode"></button>
+      <div class="lang-switch">
+        <button class="pill" data-lang="en">EN</button>
+        <button class="pill" data-lang="nl">NL</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Top utility bar with hamburger -->
+  <header class="topbar">
+    <button class="icon-btn" id="openMenu" aria-label="Open menu">☰</button>
+    <span class="brand">Mado</span>
+    <div class="topbar-actions">
+      <button class="toggle mini" id="darkToggleTop" title="Dark mode">●</button>
+      <div class="lang-switch mini">
+        <button class="pill" data-lang="en" title="English">EN</button>
+        <button class="pill" data-lang="nl" title="Nederlands">NL</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / “advertisement” with changeable background -->
+    <section class="hero fade-in" style="--hero:url('images/Background.png');">
+      <div class="hero-inner">
+        <h1 data-i18n="home.headline"></h1>
+        <p class="subtitle" data-i18n="home.tagline"></p>
+        <a class="btn cta" href="menu.html" data-i18n="home.orderNow"></a>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="wrapper grid-3 gap-lg fade-in">
+      <article class="card">
+        <img src="images/cards/falafel.jpg" alt="Falafel" />
+        <h3 data-i18n="home.card1Title"></h3>
+        <p data-i18n="home.card1Text"></p>
+      </article>
+      <article class="card">
+        <img src="images/cards/kebab.jpg" alt="Kebab plate" />
+        <h3 data-i18n="home.card2Title"></h3>
+        <p data-i18n="home.card2Text"></p>
+      </article>
+      <article class="card">
+        <img src="images/cards/baklava.jpg" alt="Baklava dessert" />
+        <h3 data-i18n="home.card3Title"></h3>
+        <p data-i18n="home.card3Text"></p>
+      </article>
+    </section>
+
+    <!-- Opening Hours / Open now -->
+    <section class="wrapper hours fade-in">
+      <h2 data-i18n="hours.title"></h2>
+      <div class="open-now">
+        <span id="openFlag" class="badge"></span>
+      </div>
+      <ul class="hours-list" id="hoursList">
+        <!-- Edit hours here (24h) -->
+        <li data-day="1"><span data-i18n="days.mon"></span><span>11:00–22:00</span></li>
+        <li data-day="2"><span data-i18n="days.tue"></span><span>11:00–22:00</span></li>
+        <li data-day="3"><span data-i18n="days.wed"></span><span>11:00–22:00</span></li>
+        <li data-day="4"><span data-i18n="days.thu"></span><span>11:00–23:00</span></li>
+        <li data-day="5"><span data-i18n="days.fri"></span><span>11:00–23:30</span></li>
+        <li data-day="6"><span data-i18n="days.sat"></span><span>12:00–23:30</span></li>
+        <li data-day="0"><span data-i18n="days.sun"></span><span>12:00–22:00</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrapper footer-grid">
+      <div>
+        <h4>Mado</h4>
+        <p data-i18n="footer.blurb"></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.quickLinks"></h4>
+        <nav class="footer-links">
+          <a href="menu.html" data-i18n="nav.menu"></a>
+          <a href="gallery.html" data-i18n="nav.gallery"></a>
+          <a href="about.html" data-i18n="nav.about"></a>
+          <a href="contact.html" data-i18n="nav.contact"></a>
+        </nav>
+      </div>
+      <div>
+        <h4 data-i18n="footer.follow"></h4>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="TikTok">TT</a>
+        </div>
+      </div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  </footer>
+</body>
+</html>

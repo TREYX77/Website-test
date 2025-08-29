@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-page="menu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mado — Menu</title>
+  <meta name="description" content="Explore Mado's menu: Middle Eastern & European favorites." />
+  <link rel="icon" href="images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <aside id="sideMenu" aria-hidden="true">
+    <div class="menu-header">
+      <span class="brand">Mado</span>
+      <button class="icon-btn" id="closeMenu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="menu-nav">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a class="active" href="menu.html" data-i18n="nav.menu"></a>
+      <a href="gallery.html" data-i18n="nav.gallery"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a href="contact.html" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="menu-footer">
+      <button class="toggle" id="darkToggle" data-i18n="ui.darkMode"></button>
+      <div class="lang-switch">
+        <button class="pill" data-lang="en">EN</button>
+        <button class="pill" data-lang="nl">NL</button>
+      </div>
+    </div>
+  </aside>
+
+  <header class="topbar">
+    <button class="icon-btn" id="openMenu" aria-label="Open menu">☰</button>
+    <span class="brand">Mado</span>
+    <div class="topbar-actions">
+      <button class="toggle mini" id="darkToggleTop" title="Dark mode">●</button>
+      <div class="lang-switch mini">
+        <button class="pill" data-lang="en">EN</button>
+        <button class="pill" data-lang="nl">NL</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <h1 class="page-title" data-i18n="menu.title"></h1>
+
+    <!-- Mezze -->
+    <h2 class="section-title" data-i18n="menu.mezze"></h2>
+    <div class="menu-grid">
+      <!-- Duplicate item blocks as needed; change image filenames -->
+      <article class="menu-item fade-in">
+        <img src="images/dishes/hummus.jpg" alt="Hummus" />
+        <div>
+          <h3 data-i18n="dish.hummus.name"></h3>
+          <p data-i18n="dish.hummus.desc"></p>
+        </div>
+        <span class="price">€7.00</span>
+      </article>
+
+      <article class="menu-item fade-in">
+        <img src="images/dishes/tabbouleh.jpg" alt="Tabbouleh" />
+        <div>
+          <h3 data-i18n="dish.tabbouleh.name"></h3>
+          <p data-i18n="dish.tabbouleh.desc"></p>
+        </div>
+        <span class="price">€8.00</span>
+      </article>
+    </div>
+
+    <!-- Mains -->
+    <h2 class="section-title" data-i18n="menu.mains"></h2>
+    <div class="menu-grid">
+      <article class="menu-item fade-in">
+        <img src="images/dishes/shawarma.jpg" alt="Chicken Shawarma" />
+        <div>
+          <h3 data-i18n="dish.shawarma.name"></h3>
+          <p data-i18n="dish.shawarma.desc"></p>
+        </div>
+        <span class="price">€12.00</span>
+      </article>
+
+      <article class="menu-item fade-in">
+        <img src="images/dishes/kebab.jpg" alt="Beef Kebab" />
+        <div>
+          <h3 data-i18n="dish.kebab.name"></h3>
+          <p data-i18n="dish.kebab.desc"></p>
+        </div>
+        <span class="price">€15.00</span>
+      </article>
+
+      <article class="menu-item fade-in">
+        <img src="images/dishes/pizza.jpg" alt="Margherita Pizza" />
+        <div>
+          <h3 data-i18n="dish.pizza.name"></h3>
+          <p data-i18n="dish.pizza.desc"></p>
+        </div>
+        <span class="price">€11.00</span>
+      </article>
+    </div>
+
+    <!-- Desserts -->
+    <h2 class="section-title" data-i18n="menu.desserts"></h2>
+    <div class="menu-grid">
+      <article class="menu-item fade-in">
+        <img src="images/dishes/baklava.jpg" alt="Baklava" />
+        <div>
+          <h3 data-i18n="dish.baklava.name"></h3>
+          <p data-i18n="dish.baklava.desc"></p>
+        </div>
+        <span class="price">€5.00</span>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrapper footer-grid">
+      <div>
+        <h4>Mado</h4>
+        <p data-i18n="footer.blurb"></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.quickLinks"></h4>
+        <nav class="footer-links">
+          <a href="index.html" data-i18n="nav.home"></a>
+          <a href="gallery.html" data-i18n="nav.gallery"></a>
+          <a href="about.html" data-i18n="nav.about"></a>
+          <a href="contact.html" data-i18n="nav.contact"></a>
+        </nav>
+      </div>
+      <div>
+        <h4 data-i18n="footer.follow"></h4>
+        <div class="socials">
+          <a href="#">IG</a><a href="#">FB</a><a href="#">TT</a>
+        </div>
+      </div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  </footer>
+</body>
+</html>

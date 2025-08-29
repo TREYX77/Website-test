@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-page="about">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mado — About</title>
+  <meta name="description" content="Our story — Mado, where Middle Eastern flavors meet modern vibes." />
+  <link rel="icon" href="images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <aside id="sideMenu" aria-hidden="true">
+    <div class="menu-header">
+      <span class="brand">Mado</span>
+      <button class="icon-btn" id="closeMenu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="menu-nav">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a href="menu.html" data-i18n="nav.menu"></a>
+      <a href="gallery.html" data-i18n="nav.gallery"></a>
+      <a class="active" href="about.html" data-i18n="nav.about"></a>
+      <a href="contact.html" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="menu-footer">
+      <button class="toggle" id="darkToggle" data-i18n="ui.darkMode"></button>
+      <div class="lang-switch">
+        <button class="pill" data-lang="en">EN</button>
+        <button class="pill" data-lang="nl">NL</button>
+      </div>
+    </div>
+  </aside>
+
+  <header class="topbar">
+    <button class="icon-btn" id="openMenu" aria-label="Open menu">☰</button>
+    <span class="brand">Mado</span>
+    <div class="topbar-actions">
+      <button class="toggle mini" id="darkToggleTop" title="Dark mode">●</button>
+      <div class="lang-switch mini">
+        <button class="pill" data-lang="en">EN</button>
+        <button class="pill" data-lang="nl">NL</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner fade-in" style="--hero:url('images/about-hero.jpg');">
+      <div class="wrapper">
+        <h1 class="page-title" data-i18n="about.title"></h1>
+        <p class="lead" data-i18n="about.lead"></p>
+      </div>
+    </section>
+
+    <section class="wrapper grid-2 gap-lg fade-in">
+      <div class="card">
+        <h3 data-i18n="about.block1Title"></h3>
+        <p data-i18n="about.block1Text"></p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="about.block2Title"></h3>
+        <p data-i18n="about.block2Text"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrapper footer-grid">
+      <div>
+        <h4>Mado</h4>
+        <p data-i18n="footer.blurb"></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.quickLinks"></h4>
+        <nav class="footer-links">
+          <a href="index.html" data-i18n="nav.home"></a>
+          <a href="menu.html" data-i18n="nav.menu"></a>
+          <a href="gallery.html" data-i18n="nav.gallery"></a>
+          <a href="contact.html" data-i18n="nav.contact"></a>
+        </nav>
+      </div>
+      <div>
+        <h4 data-i18n="footer.follow"></h4>
+        <div class="socials">
+          <a href="#">IG</a><a href="#">FB</a><a href="#">TT</a>
+        </div>
+      </div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-page="contact">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mado — Contact</title>
+  <meta name="description" content="Contact Mado — address, phone, email, and hours." />
+  <link rel="icon" href="images/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <aside id="sideMenu" aria-hidden="true">
+    <div class="menu-header">
+      <span class="brand">Mado</span>
+      <button class="icon-btn" id="closeMenu" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="menu-nav">
+      <a href="index.html" data-i18n="nav.home"></a>
+      <a href="menu.html" data-i18n="nav.menu"></a>
+      <a href="gallery.html" data-i18n="nav.gallery"></a>
+      <a href="about.html" data-i18n="nav.about"></a>
+      <a class="active" href="contact.html" data-i18n="nav.contact"></a>
+    </nav>
+    <div class="menu-footer">
+      <button class="toggle" id="darkToggle" data-i18n="ui.darkMode"></button>
+      <div class="lang-switch">
+        <button class="pill" data-lang="en">EN</button>
+        <button class="pill" data-lang="nl">NL</button>
+      </div>
+    </div>
+  </aside>
+
+  <header class="topbar">
+    <button class="icon-btn" id="openMenu" aria-label="Open menu">☰</button>
+    <span class="brand">Mado</span>
+    <div class="topbar-actions">
+      <button class="toggle mini" id="darkToggleTop" title="Dark mode">●</button>
+      <div class="lang-switch mini">
+        <button class="pill" data-lang="en">EN</button>
+        <button class="pill" data-lang="nl">NL</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper grid-2 gap-lg">
+    <section class="card fade-in">
+      <h1 class="page-title" data-i18n="contact.title"></h1>
+      <p><strong data-i18n="contact.address"></strong>: 123 Spice Road, Amsterdam, NL</p>
+      <p><strong data-i18n="contact.phone"></strong>: +31 20 123 4567</p>
+      <p><strong data-i18n="contact.email"></strong>: info@mado.com</p>
+
+      <h2 class="section-title" data-i18n="hours.title"></h2>
+      <div class="open-now">
+        <span id="openFlag" class="badge"></span>
+      </div>
+      <ul class="hours-list" id="hoursList">
+        <li data-day="1"><span data-i18n="days.mon"></span><span>11:00–22:00</span></li>
+        <li data-day="2"><span data-i18n="days.tue"></span><span>11:00–22:00</span></li>
+        <li data-day="3"><span data-i18n="days.wed"></span><span>11:00–22:00</span></li>
+        <li data-day="4"><span data-i18n="days.thu"></span><span>11:00–23:00</span></li>
+        <li data-day="5"><span data-i18n="days.fri"></span><span>11:00–23:30</span></li>
+        <li data-day="6"><span data-i18n="days.sat"></span><span>12:00–23:30</span></li>
+        <li data-day="0"><span data-i18n="days.sun"></span><span>12:00–22:00</span></li>
+      </ul>
+    </section>
+
+    <section class="card fade-in">
+      <h2 class="section-title" data-i18n="contact.formTitle"></h2>
+      <form class="form">
+        <label>
+          <span data-i18n="form.name"></span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span data-i18n="form.email"></span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span data-i18n="form.message"></span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit" data-i18n="form.send"></button>
+      </form>
+      <!-- Map placeholder (replace src with your embed) -->
+      <div class="map">
+        <img src="images/map-placeholder.jpg" alt="Map placeholder" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrapper footer-grid">
+      <div>
+        <h4>Mado</h4>
+        <p data-i18n="footer.blurb"></p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.quickLinks"></h4>
+        <nav class="footer-links">
+          <a href="index.html" data-i18n="nav.home"></a>
+          <a href="menu.html" data-i18n="nav.menu"></a>
+          <a href="gallery.html" data-i18n="nav.gallery"></a>
+          <a href="about.html" data-i18n="nav.about"></a>
+        </nav>
+      </div>
+      <div>
+        <h4 data-i18n="footer.follow"></h4>
+        <div class="socials">
+          <a href="#">IG</a><a href="#">FB</a><a href="#">TT</a>
+        </div>
+      </div>
+    </div>
+    <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  </footer>
+</body>
+</html>
